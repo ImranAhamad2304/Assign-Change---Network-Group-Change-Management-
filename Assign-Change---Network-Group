@@ -1,0 +1,7 @@
+var pri = g_form.getValue('priority');
+var cat = g_form.getValue('category');
+If ( cat == 'Network' && pri == '1')
+ {
+g_form.setValue('assignment_group','Network CAB Managers');
+g_form.setValue('assigned_to','Christen Mitchell');
+}
